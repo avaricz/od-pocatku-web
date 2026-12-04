@@ -524,13 +524,13 @@
 {
   "id": 41,
   "title": "Předporodní kurz pro páry",
-  "date_start": "2026-12-04 17:00:00",
-  "date_end": "2026-12-04 18:30:00",
-  "adress": "Klubíčko - Albertova 4062, Kroměříž",
+  "date_start": "2026-12-04 16:30:00",
+  "date_end": "2026-12-04 18:00:00",
+  "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
   "price": "400,- / pár",
   "image": null,
-  "map_image": "map_klubicko.png",
-  "map_url": "https://www.google.cz/maps/dir//Klub%C3%AD%C4%8Dko+Krom%C4%9B%C5%99%C3%AD%C5%BE,+z.+s.,+Albertova+4062%2F8,+767+01+Krom%C4%9B%C5%99%C3%AD%C5%BE+1/",
+  "map_image": "velehradska_41.png",
+  "map_url": "https://maps.app.goo.gl/1J4whuHin179HGPF9",
   "description": "<p>Svižný a praktický workshop k porodu. Informace jasně a výstižně.</p>\n<br>\n<p>Co Vás čeká:</p>\n<ul>\n  <li>- informace pro partnery o porodu a šestinedělí</li>\n  <li>- praktický nácvik úlevových masáží a porodních pozic</li>\n  <li>- co dělat, když se porod rozjede</li>\n  <li>- jak být tou nejlepší oporou a plnohodnotným partnerem u porodu</li>\n</ul>",
   "reservation_link": "mailto:kolova@klubickokm.cz"
 },
@@ -562,6 +562,19 @@
 },
 {
   "id": 44,
+  "title": "Předporodní kurz pro páry",
+  "date_start": "2026-12-13 16:30:00",
+  "date_end": "2026-12-13 18:00:00",
+  "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
+  "price": "400,- / pár",
+  "image": null,
+  "map_image": "velehradska_41.png",
+  "map_url": "https://maps.app.goo.gl/1J4whuHin179HGPF9",
+  "description": "<p>Svižný a praktický workshop k porodu. Informace jasně a výstižně.</p>\n<br>\n<p>Co Vás čeká:</p>\n<ul>\n  <li>- informace pro partnery o porodu a šestinedělí</li>\n  <li>- praktický nácvik úlevových masáží a porodních pozic</li>\n  <li>- co dělat, když se porod rozjede</li>\n  <li>- jak být tou nejlepší oporou a plnohodnotným partnerem u porodu</li>\n</ul>",
+  "reservation_link": "https://studio-od-pocatku.reservio.com/order?what=event&event=5f3e1c0b-8d4e-4a2b-9c6e-1f2b3c4d5e6f"
+},
+{
+  "id": 45,
   "title": "Pohybově-hudební hernička pro děti",
   "date_start": "2027-01-16 09:30:00",
   "date_end": "2027-01-16 11:30:00",
@@ -574,7 +587,7 @@
   "reservation_link": "mailto:lucieodpocatku@gmail.com"
 },
 {
-  "id": 45,
+  "id": 46,
   "title": "Pohybově-hudební hernička pro děti",
   "date_start": "2027-01-30 09:30:00",
   "date_end": "2027-01-30 11:30:00",
