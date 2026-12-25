@@ -87,6 +87,12 @@ export const navigation: NavigationItem[] = [
     showInFooter: true,
     innerLinks: [
       {
+        label: "Cvičení pro těhotné",
+        type: "link",
+        link: "/kurzy-a-workshopy/cviceni-pro-tehotne",
+        showInFooter: true,
+      },
+      {
         label: "Předporodní kurzy",
         type: "link",
         link: "/kurzy-a-workshopy/predporodni-kurzy",

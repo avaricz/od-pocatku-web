@@ -18,4 +18,5 @@ export type ValidPaths =
   | "/kurzy-a-workshopy/bioenergetika-prace-s-telem-a-emocemi"
   | "/kurzy-a-workshopy/dechove-techniky"
   | "/kurzy-a-workshopy/fyzicka-priprava-na-porod"
-  | "/kurzy-a-workshopy/kurz-posilovani-stredu-tela-a-panevniho-dna";
+  | "/kurzy-a-workshopy/kurz-posilovani-stredu-tela-a-panevniho-dna"
+  | "/kurzy-a-workshopy/cviceni-pro-tehotne";
