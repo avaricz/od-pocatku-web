@@ -21,7 +21,7 @@ export const eventCategories: Record<EventCategory, EventCategoryInfo> = {
     deti: {
         filter: 'Pro děti',
         label: 'Pro děti a rodiče',
-        image: { src: '/img/6_org.jpg', alt: 'Usměvavá maminka se třemi dětmi' },
+        image: { src: '/img/8_org.jpeg', alt: 'Maminky s malými dětmi sedí v kruhu kolem lektorky' },
     },
     // Události bez vyplněné kategorie
     ostatni: {
