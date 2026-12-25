@@ -576,6 +576,7 @@
 {
   "id": 47,
   "title": "Předporodní kurz: Vše o porodu",
+  "category": "kurz",
   "date_start": "2027-01-09 09:00:00",
   "date_end": "2027-01-09 12:00:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -589,6 +590,7 @@
 {
   "id": 45,
   "title": "Pohybově-hudební hernička pro děti",
+  "category": "deti",
   "date_start": "2027-01-16 09:30:00",
   "date_end": "2027-01-16 11:30:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -602,6 +604,7 @@
 {
   "id": 48,
   "title": "Předporodní kurz: Šestinedělí, kojení a rané mateřství",
+  "category": "kurz",
   "date_start": "2027-01-23 09:00:00",
   "date_end": "2027-01-23 12:00:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -615,6 +618,7 @@
 {
   "id": 46,
   "title": "Pohybově-hudební hernička pro děti",
+  "category": "deti",
   "date_start": "2027-01-30 09:30:00",
   "date_end": "2027-01-30 11:30:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -628,6 +632,7 @@
 {
   "id": 49,
   "title": "Předporodní kurz pro páry",
+  "category": "pary",
   "date_start": "2027-02-12 17:00:00",
   "date_end": "2027-02-12 18:30:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -641,6 +646,7 @@
 {
   "id": 50,
   "title": "Předporodní kurz: FIT na porod - fyzická příprava",
+  "category": "kurz",
   "date_start": "2027-02-27 09:00:00",
   "date_end": "2027-02-27 12:00:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -654,6 +660,7 @@
 {
   "id": 51,
   "title": "Předporodní kurz: Vše o porodu",
+  "category": "kurz",
   "date_start": "2027-03-14 16:00:00",
   "date_end": "2027-03-14 19:00:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -667,6 +674,7 @@
 {
   "id": 52,
   "title": "Předporodní kurz: Šestinedělí, kojení a rané mateřství",
+  "category": "kurz",
   "date_start": "2027-04-04 16:00:00",
   "date_end": "2027-04-04 19:00:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -680,6 +688,7 @@
 {
   "id": 53,
   "title": "Předporodní kurz pro páry",
+  "category": "pary",
   "date_start": "2027-04-16 17:00:00",
   "date_end": "2027-04-16 18:30:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",
@@ -693,6 +702,7 @@
 {
   "id": 54,
   "title": "Předporodní kurz: FIT na porod - fyzická příprava",
+  "category": "kurz",
   "date_start": "2027-04-25 16:00:00",
   "date_end": "2027-04-25 19:00:00",
   "adress": "Studio Od počátku - Velehradská 507, Kroměříž",

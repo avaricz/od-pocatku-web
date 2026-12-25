@@ -1,6 +1,9 @@
+export type EventCategory = 'kurz' | 'pary' | 'deti' | 'ostatni';
+
 export interface Event {
     id: number;
     title: string;
+    category?: EventCategory;
     date_start: string;
     date_end: string;
     adress: string;
